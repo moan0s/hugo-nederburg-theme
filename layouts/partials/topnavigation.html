@@ -25,7 +25,7 @@
     {{ with .Site.Params.social.facebook }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="facebook" target="_blank">
-        <i class="fab fa-facebook-square" title="facebook"></i>
+        <i class="fab fa-facebook-square" aria-hidden="true" title="facebook"></i>
         <span class="screen-reader-text">facebook</span>
       </a>
     </li>
@@ -34,7 +34,7 @@
     {{ with .Site.Params.social.googleplus }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="gplus" target="_blank">
-        <i class="fab fa-google-plus-g" title="googleplus"></i>
+        <i class="fab fa-google-plus-g" aria-hidden="true" title="googleplus"></i>
         <span class="screen-reader-text">googleplus</span>
       </a>
     </li>
@@ -43,7 +43,7 @@
     {{ with .Site.Params.social.twitter }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="twitter" target="_blank">
-        <i class="fab fa-twitter-square" title="twitter"></i>
+        <i class="fab fa-twitter-square" aria-hidden="true" title="twitter"></i>
         <span class="screen-reader-text">twitter</span>
       </a>
     </li>
@@ -52,7 +52,7 @@
     {{ with .Site.Params.social.instagram }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="instagram" target="_blank">
-        <i class="fab fa-instagram" title="instagram"></i>
+        <i class="fab fa-instagram" aria-hidden="true" title="instagram"></i>
         <span class="screen-reader-text">instagram</span>
       </a>
     </li>
@@ -61,7 +61,7 @@
     {{ with .Site.Params.social.email }}
     <li>
       <a href="mailto:{{ . }}" data-animate-hover="pulse" class="email">
-        <i class="fas fa-envelope" title="email"></i>
+        <i class="fas fa-envelope" aria-hidden="true" title="email"></i>
         <span class="screen-reader-text">email</span>
       </a>
     </li>
@@ -70,7 +70,7 @@
     {{ with .Site.Params.social.linkedin }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="linkedin" target="_blank">
-        <i class="fab fa-linkedin-in" title="linkedin"></i>
+        <i class="fab fa-linkedin-in" aria-hidden="true" title="linkedin"></i>
         <span class="screen-reader-text">linkedin</span>
       </a>
     </li>
@@ -79,7 +79,7 @@
     {{ with .Site.Params.social.stackoverflow }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="stackoverflow" target="_blank">
-        <i class="fab fa-stack-overflow" title="stackoverflow"></i>
+        <i class="fab fa-stack-overflow" aria-hidden="true" title="stackoverflow"></i>
         <span class="screen-reader-text">stackoverflow</span>
       </a>
     </li>
@@ -89,7 +89,7 @@
     {{ with .Site.Params.social.github }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="github" target="_blank">
-        <i class="fab fa-github" title="github"></i>
+        <i class="fab fa-github" aria-hidden="true" title="github"></i>
         <span class="screen-reader-text">github</span>
       </a>
     </li>
@@ -99,7 +99,7 @@
     {{ with .Site.Params.social.pinterest }}
     <li>
       <a href="{{ . }}" data-animate-hover="pulse" class="pinterest" target="_blank">
-        <i class="fab fa-pinterest" title="pinterest"></i>
+        <i class="fab fa-pinterest" aria-hidden="true" title="pinterest"></i>
         <span class="screen-reader-text">pinterest</span>
       </a>
     </li>
@@ -108,7 +108,7 @@
     {{ with .Site.Params.social.mastodon}}
     <li>
       <a href="{{ . }}" rel="me" data-animate-hover="pulse" class="mastodon" target="_blank">
-        <i class="fab fa-mastodon" title="mastodon"></i>
+        <i class="fab fa-mastodon" aria-hidden="true" title="mastodon"></i>
         <span class="screen-reader-text">mastodon</span>
       </a>
     </li>
@@ -119,7 +119,7 @@
     {{ with site.Home.OutputFormats.Get "RSS" }}
     <li>
       <a href="{{ .RelPermalink  }}" data-animate-hover="pulse" class="rss" target="_blank">
-        <i class="fas fa-rss" title="rss"></i>
+        <i class="fas fa-rss" aria-hidden="true" title="rss"></i>
         <span class="screen-reader-text">rss</span>
       </a>
     </li>
